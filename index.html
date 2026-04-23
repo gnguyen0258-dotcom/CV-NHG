@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nguyễn Hoàng Giang - Chuyên viên Phát triển Dữ liệu Bất động sản | Portfolio chuyên nghiệp">
+  <title>Nguyễn Hoàng Giang | Portfolio</title>
+  <link rel="stylesheet" href="style.css?v=masculine4">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta name="author" content="Nguyễn Hoàng Giang">
+  <meta name="copyright" content="Copyright © 2025 by Nguyễn Hoàng Giang">
+  <meta name="branding" content="NHG Professional Portfolio">
+</head>
+<body>
+
+<!-- Particle Background -->
+<canvas id="particleCanvas"></canvas>
+
+<!-- Background Animation -->
+<div class="bg-animation">
+  <div class="bg-orb"></div>
+  <div class="bg-orb"></div>
+  <div class="bg-orb"></div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+    <div class="logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+      NHG.
+    </div>
+  <button class="nav-toggle" aria-label="Menu">☰</button>
+  <ul class="nav-links">
+    <li><a href="#hero" class="active">Trang chủ</a></li>
+    <li><a href="#about">Giới thiệu</a></li>
+    <li><a href="#experience">Kinh nghiệm</a></li>
+    <li><a href="#skills">Kỹ năng</a></li>
+    <li><a href="#education">Học vấn</a></li>
+    <li><a href="#activities">Hoạt động</a></li>
+    <li><a href="#contact">Liên hệ</a></li>
+  </ul>
+  <a href="https://drive.google.com/file/d/14-QO5xnB4UtKXQE7ifNF27pCAw0H5TFg/view?usp=sharing" target="_blank" class="btn-download" title="Xem/Tải CV (Google Drive)">
+    <i class="fas fa-external-link-alt"></i>
+    <span>Tải CV</span>
+  </a>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-greeting">Xin chào, tôi là</div>
+      <h1 class="hero-name">Nguyễn Hoàng <span>Giang</span></h1>
+      <p class="hero-title" id="typewriter-text"></p><span class="typewriter-cursor"></span>
+      <p class="hero-desc">Mục tiêu trở thành chuyên viên đầu tư tài sản chuyên nghiệp, có khả năng phân tích thị trường, xây dựng mô hình định giá và đánh giá rủi ro tài sản một cách độc lập và chính xác. Đam mê nghiên cứu thị trường bất động sản và phát triển dữ liệu.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Liên hệ ngay</a>
+        <a href="#experience" class="btn btn-outline"><i class="fas fa-briefcase"></i> Xem kinh nghiệm</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num" data-count="4" data-suffix="+">0</div>
+          <div class="stat-label">Năm kinh nghiệm</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-count="4" data-suffix="">0</div>
+          <div class="stat-label">Vị trí đã đảm nhận</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-count="5" data-suffix="">0</div>
+          <div class="stat-label">Năm học tại ĐHXD</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo">
+        <img src="avatar.jpg" alt="Nguyễn Hoàng Giang" onerror="this.src='https://ui-avatars.com/api/?name=Hoang+Giang&size=340&background=8b5cf6&color=fff&bold=true&font-size=0.4'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section" id="about" style="position: relative; overflow: hidden;">
+  <div class="watermark-bg">Giang NH</div>
+  <div class="section-header fade-in">
+    <span class="section-label">Giới thiệu</span>
+    <h2 class="section-title">Về <span>Tôi</span></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-card fade-in">
+      <div class="about-card-icon">🎯</div>
+      <h3>Mục tiêu nghề nghiệp</h3>
+      <p>Mục tiêu trở thành chuyên viên đầu tư tài sản chuyên nghiệp, có khả năng phân tích thị trường, xây dựng mô hình định giá và đánh giá rủi ro tài sản một cách độc lập và chính xác. Trong 3–5 năm tới, hướng đến việc tích lũy kinh nghiệm thực tế, đạt các chứng chỉ chuyên môn và đóng góp vào việc nâng cao chất lượng hoạt động định giá tại doanh nghiệp.</p>
+    </div>
+    <div class="about-card fade-in">
+      <div class="about-card-icon">💡</div>
+      <h3>Thế mạnh</h3>
+      <p>Nghiên cứu thị trường bất động sản chuyên sâu, phân tích dữ liệu và xây dựng khung giá BĐS. Có kinh nghiệm trong quản lý dự án, lập tiến độ, quy trình và hỗ trợ pháp lý liên quan đến BĐS.</p>
+    </div>
+    <div class="about-card fade-in">
+      <div class="about-card-icon">📊</div>
+      <h3>Đa dạng kinh nghiệm</h3>
+      <p>Từ kinh doanh BĐS (Đất Xanh Group), tổ chức sự kiện, chuyên viên dự án (WON INVEST) đến phát triển dữ liệu BĐS (Sao Mộc - One Mount Group) — kinh nghiệm đa dạng giúp có cái nhìn toàn diện về thị trường.</p>
+    </div>
+    <div class="about-card fade-in">
+      <div class="about-card-icon">🎸</div>
+      <h3>Sở thích</h3>
+      <p>Thể Thao, Chơi Nhạc, Du lịch. Tham gia CLB Guitar Đại học Xây Dựng Hà Nội và Ban Sự Kiện - Hội Sinh Viên trường.</p>
+    </div>
+  </div>
+  <div style="text-align: right; padding-top: 20px; padding-right: 10px;">
+    <div class="signature">Nguyễn Hoàng Giang</div>
+  </div>
+</section>
+
+<!-- ========== EXPERIENCE ========== -->
+<section class="section" id="experience">
+  <div class="section-header fade-in">
+    <span class="section-label">Hành trình</span>
+    <h2 class="section-title">Kinh nghiệm <span>Làm việc</span></h2>
+  </div>
+  <div class="timeline">
+    <!-- Job 1 - Current -->
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <div class="timeline-role">Chuyên viên Phát triển Dữ liệu</div>
+          <div class="timeline-date">12/2025 - Nay</div>
+        </div>
+        <div class="timeline-company">Công ty Tư vấn BĐS Sao Mộc - ONE MOUNT GROUP</div>
+        <ul class="timeline-desc">
+          <li>Nhận yêu cầu kiến trúc, khảo sát thực tế hiện trạng và xây dựng cơ sở dữ liệu các dự án BĐS cao tầng/thấp tầng</li>
+          <li>Thực hiện xây dựng khung giá các dự án BĐS cao tầng/thấp tầng, phát triển đơn giá đến từng BĐS cụ thể và xây dựng tỷ suất sinh lợi các loại hình BĐS dự án</li>
+          <li>Nhập liệu thông tin điều tra/khảo sát được lên hệ thống dữ liệu công ty, sau đó phân tích/đánh giá dữ liệu và xây dựng 1 vài chỉ số tổng BĐS theo công cụ của công ty</li>
+          <li>Phân tích xu hướng biến động thị trường, đánh giá nguyên nhân và dự báo biến đến đơn giá sàn/đơn giá đất/tỷ suất sinh lợi trong tương lai</li>
+          <li>Thực hiện các công việc khác theo yêu cầu và phân công từ Ban lãnh đạo công ty</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Job 2 -->
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <div class="timeline-role">Chuyên viên Dự án</div>
+          <div class="timeline-date">2025 - 2025</div>
+        </div>
+        <div class="timeline-company">WON INVEST - WON GROUP</div>
+        <ul class="timeline-desc">
+          <li>Nghiên cứu thị trường bất động sản</li>
+          <li>Lập và lên ý tưởng thiết kế, mô hình cho các sản phẩm bất động sản</li>
+          <li>Hỗ trợ Quản lý dự án, lập tiến độ, quy trình, tiến trình</li>
+          <li>Hỗ trợ bộ sổ thuế và các đơn từ ban pháp lý liên quan</li>
+          <li>Đo bóc tách khối lượng bản vẽ</li>
+          <li>Quản lý cơ sở dữ liệu và hành chính nội bộ</li>
+          <li>Hỗ trợ nối và các đơn vị chuyên môn dự án (đơn vị thiết kế, marketing, pháp lý, thi công...)</li>
+          <li>Hỗ trợ lập bảng giá bán hàng</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Job 3 -->
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <div class="timeline-role">Tổ chức Sự kiện</div>
+          <div class="timeline-date">2021 - 2024</div>
+        </div>
+        <div class="timeline-company"></div>
+        <ul class="timeline-desc">
+          <li>Tham gia tổ chức các sự kiện lớn nhỏ</li>
+          <li>Tham gia biểu diễn trên các sân khấu lớn nhỏ và ở nước</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Job 4 -->
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <div class="timeline-role">Nhân viên Kinh doanh BĐS</div>
+          <div class="timeline-date">2021 - 2021</div>
+        </div>
+        <div class="timeline-company">Đất Xanh Group</div>
+        <ul class="timeline-desc">
+          <li>Tìm kiếm và tư vấn khách hàng tiềm năng</li>
+          <li>Tham phân, chiết giao dịch được sự hướng dẫn của trưởng nhóm</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section class="section" id="skills">
+  <div class="section-header fade-in">
+    <span class="section-label">Năng lực</span>
+    <h2 class="section-title">Kỹ năng <span>Chuyên môn</span></h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-category fade-in">
+      <div class="skill-cat-title"><span class="skill-cat-icon">💼</span> Kỹ năng chuyên môn</div>
+      <div class="skill-items">
+        <span class="skill-tag">Kỹ năng giao tiếp và đàm phán</span>
+        <span class="skill-tag">Lập kế hoạch và tổ chức sự kiện</span>
+        <span class="skill-tag">Phân tích báo cáo tài chính DN</span>
+        <span class="skill-tag">Phân tích kỹ thuật cơ bản</span>
+        <span class="skill-tag">Vibe Coding</span>
+      </div>
+    </div>
+    <div class="skill-category fade-in">
+      <div class="skill-cat-title"><span class="skill-cat-icon">🛠️</span> Công cụ & Phần mềm</div>
+      <div class="skill-items">
+        <span class="skill-tag">Microsoft Word</span>
+        <span class="skill-tag">Microsoft PowerPoint</span>
+        <span class="skill-tag">Microsoft Excel</span>
+        <span class="skill-tag">AutoCAD</span>
+        <span class="skill-tag">Google Antigravity</span>
+        <span class="skill-tag">N8N</span>
+      </div>
+    </div>
+    <div class="skill-category fade-in">
+      <div class="skill-cat-title"><span class="skill-cat-icon">🗣️</span> Kỹ năng mềm</div>
+      <div class="skill-items">
+        <span class="skill-tag">Sử dụng tiếng Anh ở mức cơ bản</span>
+        <span class="skill-tag">Sử dụng AI vào trong công việc và đời sống</span>
+      </div>
+    </div>
+    <div class="skill-category fade-in">
+      <div class="skill-cat-title"><span class="skill-cat-icon">🎯</span> Sở thích</div>
+      <div class="skill-items">
+        <span class="skill-tag">Thể Thao</span>
+        <span class="skill-tag">Chơi Nhạc</span>
+        <span class="skill-tag">Du lịch</span>
+        <span class="skill-tag">Sáng tạo</span>
+        <span class="skill-tag">Học hỏi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EDUCATION ========== -->
+<section class="section" id="education">
+  <div class="section-header fade-in">
+    <span class="section-label">Học vấn</span>
+    <h2 class="section-title">Trình độ <span>Học vấn</span></h2>
+  </div>
+  <div class="edu-card fade-in">
+    <div class="edu-icon">🎓</div>
+    <div class="edu-info">
+      <h3>Kinh tế và Quản lý Xây dựng</h3>
+      <div class="edu-school">Đại học Xây Dựng Hà Nội</div>
+      <div class="edu-major">Chuyên ngành: Kinh tế và Quản Lý Bất Động Sản</div>
+      <div class="edu-date">2020 - 2025</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ACTIVITIES ========== -->
+<section class="section" id="activities">
+  <div class="section-header fade-in">
+    <span class="section-label">Ngoại khóa</span>
+    <h2 class="section-title">Hoạt động <span>Ngoại khóa</span></h2>
+  </div>
+  <div class="activities-grid">
+    <div class="activity-card fade-in">
+      <h3>🎓 Hội Sinh Viên</h3>
+      <div class="activity-org">Ban Sự Kiện - Hội Sinh Viên trường Đại Học Xây Dựng Hà Nội (2021 - 2025)</div>
+      <ul>
+        <li>Tham gia giao lưu, chia sẻ kiến thức</li>
+        <li>Tìm kiếm nhà tài trợ, kêu gọi tài trợ để thêm nguồn sách tổ chức các hoạt động cho các sự kiện nhà trường</li>
+        <li>Tìm kiếm, liên hệ với những Ca sĩ, KOL nhằm phục vụ cho hoạt động của nhà trường và các câu lạc bộ</li>
+        <li>Lên lịch trình, timeline, ý tưởng cho các sự kiện sắp tới</li>
+        <li>Đảm bảo chương trình diễn ra mượt mà</li>
+      </ul>
+    </div>
+    <div class="activity-card fade-in">
+      <h3>🎵 CLB Guitar Đại học Xây Dựng Hà Nội</h3>
+      <div class="activity-org">Ban tổ chức - Ban chuyên môn (2021 - 2025)</div>
+      <ul>
+        <li>Tham gia hoạt động giao lưu âm nhạc</li>
+        <li>Rèn luyện kỹ năng teamwork và sáng tạo</li>
+        <li>Tham gia biểu diễn và tổ chức các sự kiện âm nhạc lớn, nhỏ tại các trường Đại học và các phòng trà</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section" id="contact">
+  <div class="section-header fade-in">
+    <span class="section-label">Kết nối</span>
+    <h2 class="section-title">Liên hệ <span>Với tôi</span></h2>
+  </div>
+  <div class="contact-grid">
+    <a href="tel:0366552116" class="contact-card fade-in">
+      <div class="contact-icon"><i class="fas fa-phone"></i></div>
+      <div>
+        <h4>Điện thoại</h4>
+        <p>0366 552 116</p>
+      </div>
+    </a>
+    <a href="mailto:ngiang316@gmail.com" class="contact-card fade-in">
+      <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+      <div>
+        <h4>Email</h4>
+        <p>ngiang316@gmail.com</p>
+      </div>
+    </a>
+    <div class="contact-card fade-in">
+      <div class="contact-icon"><i class="fas fa-birthday-cake"></i></div>
+      <div>
+        <h4>Ngày sinh</h4>
+        <p>25/10/2002</p>
+      </div>
+    </div>
+    <a href="https://www.linkedin.com/in/HoangGiang25" target="_blank" class="contact-card fade-in">
+      <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+      <div>
+        <h4>LinkedIn</h4>
+        <p>HoangGiang25</p>
+      </div>
+    </a>
+    <div class="contact-card fade-in">
+      <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+      <div>
+        <h4>Địa chỉ</h4>
+        <p>Quận Thanh Xuân, TP. Hà Nội</p>
+      </div>
+    </div>
+    <div class="contact-card fade-in">
+      <div class="contact-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div>
+        <h4>Chuyên ngành</h4>
+        <p>KT & QL Bất Động Sản</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-brand">NHG.</div>
+    <div class="copyright-box">
+      <p>&copy; 2025 Bản quyền thuộc về <b>Nguyễn Hoàng Giang</b></p>
+      <p>Bảo lưu mọi quyền chuyên môn và sở hữu trí tuệ.</p>
+      <p style="font-size: 0.7rem; margin-top: 10px; opacity: 0.5;">Designed with Precision & Passion</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
