@@ -26,20 +26,19 @@
 <!-- Navbar -->
 <nav class="navbar" id="navbar">
     <div class="logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-      NHG.
+      NHG<span>.</span>
     </div>
   <button class="nav-toggle" aria-label="Menu">☰</button>
   <ul class="nav-links">
     <li><a href="#hero" class="active">Trang chủ</a></li>
     <li><a href="#about">Giới thiệu</a></li>
+    <li><a href="#projects">Dự án</a></li>
     <li><a href="#experience">Kinh nghiệm</a></li>
     <li><a href="#skills">Kỹ năng</a></li>
-    <li><a href="#education">Học vấn</a></li>
-    <li><a href="#activities">Hoạt động</a></li>
     <li><a href="#contact">Liên hệ</a></li>
   </ul>
-  <a href="https://drive.google.com/file/d/14-QO5xnB4UtKXQE7ifNF27pCAw0H5TFg/view?usp=sharing" target="_blank" class="btn-download" title="Xem/Tải CV (Google Drive)">
-    <i class="fas fa-external-link-alt"></i>
+  <a href="https://drive.google.com/file/d/14-QO5xnB4UtKXQE7ifNF27pCAw0H5TFg/view?usp=sharing" target="_blank" class="btn btn-primary shimmer" title="Xem/Tải CV (Google Drive)">
+    <i class="fas fa-file-download"></i>
     <span>Tải CV</span>
   </a>
 </nav>
@@ -48,13 +47,13 @@
 <section class="hero" id="hero">
   <div class="hero-inner">
     <div class="hero-text">
-      <div class="hero-greeting">Xin chào, tôi là</div>
+      <div class="hero-greeting">Building Data, Driving Growth</div>
       <h1 class="hero-name">Nguyễn Hoàng <span>Giang</span></h1>
       <p class="hero-title" id="typewriter-text"></p><span class="typewriter-cursor"></span>
-      <p class="hero-desc">Mục tiêu trở thành chuyên viên đầu tư tài sản chuyên nghiệp, có khả năng phân tích thị trường, xây dựng mô hình định giá và đánh giá rủi ro tài sản một cách độc lập và chính xác. Đam mê nghiên cứu thị trường bất động sản và phát triển dữ liệu.</p>
+      <p class="hero-desc">Chuyên viên phát triển dữ liệu và phân tích thị trường Bất động sản với tư duy hệ thống. Chuyên sâu trong việc xây dựng khung giá, dự báo xu hướng và tối ưu hóa quy trình đầu tư dựa trên dữ liệu thực tế.</p>
       <div class="hero-btns">
-        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Liên hệ ngay</a>
-        <a href="#experience" class="btn btn-outline"><i class="fas fa-briefcase"></i> Xem kinh nghiệm</a>
+        <a href="#contact" class="btn btn-primary shimmer"><i class="fas fa-paper-plane"></i> Kết nối ngay</a>
+        <a href="#projects" class="btn btn-outline"><i class="fas fa-th-large"></i> Xem dự án</a>
       </div>
       <div class="hero-stats">
         <div class="stat">
@@ -113,6 +112,51 @@
   </div>
 </section>
 
+<!-- ========== PROJECTS ========== -->
+<section class="section" id="projects">
+  <div class="section-header fade-in">
+    <span class="section-label">Sản phẩm</span>
+    <h2 class="section-title">Dự án <span>Tiêu biểu</span></h2>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card fade-in">
+      <div class="project-img">📊</div>
+      <div class="project-info">
+        <div class="project-tags">
+          <span class="project-tag">Data Analysis</span>
+          <span class="project-tag">Real Estate</span>
+        </div>
+        <h3>Mô hình Định giá BĐS Cao tầng</h3>
+        <p>Xây dựng hệ thống khung giá tự động dựa trên vị trí, tiện ích và xu hướng thị trường cho các dự án tại Hà Nội.</p>
+        <a href="#" class="btn-text">Chi tiết dự án <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="project-card fade-in">
+      <div class="project-img">🏘️</div>
+      <div class="project-info">
+        <div class="project-tags">
+          <span class="project-tag">Market Research</span>
+        </div>
+        <h3>Phân tích Biến động Thị trường</h3>
+        <p>Báo cáo chuyên sâu về tỷ suất sinh lời và dự báo giá đất nền tại các khu vực vệ tinh trọng điểm.</p>
+        <a href="#" class="btn-text">Chi tiết dự án <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="project-card fade-in">
+      <div class="project-img">⚙️</div>
+      <div class="project-info">
+        <div class="project-tags">
+          <span class="project-tag">Automation</span>
+          <span class="project-tag">AI</span>
+        </div>
+        <h3>Hệ thống Thu thập Dữ liệu Tự động</h3>
+        <p>Ứng dụng N8N và AI để thu thập và làm sạch dữ liệu BĐS từ nhiều nguồn trực tuyến.</p>
+        <a href="#" class="btn-text">Chi tiết dự án <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ========== EXPERIENCE ========== -->
 <section class="section" id="experience">
   <div class="section-header fade-in">
@@ -130,11 +174,10 @@
         </div>
         <div class="timeline-company">Công ty Tư vấn BĐS Sao Mộc - ONE MOUNT GROUP</div>
         <ul class="timeline-desc">
-          <li>Nhận yêu cầu kiến trúc, khảo sát thực tế hiện trạng và xây dựng cơ sở dữ liệu các dự án BĐS cao tầng/thấp tầng</li>
-          <li>Thực hiện xây dựng khung giá các dự án BĐS cao tầng/thấp tầng, phát triển đơn giá đến từng BĐS cụ thể và xây dựng tỷ suất sinh lợi các loại hình BĐS dự án</li>
-          <li>Nhập liệu thông tin điều tra/khảo sát được lên hệ thống dữ liệu công ty, sau đó phân tích/đánh giá dữ liệu và xây dựng 1 vài chỉ số tổng BĐS theo công cụ của công ty</li>
-          <li>Phân tích xu hướng biến động thị trường, đánh giá nguyên nhân và dự báo biến đến đơn giá sàn/đơn giá đất/tỷ suất sinh lợi trong tương lai</li>
-          <li>Thực hiện các công việc khác theo yêu cầu và phân công từ Ban lãnh đạo công ty</li>
+          <li><strong>Xây dựng cơ sở dữ liệu:</strong> Khảo sát và số hóa hiện trạng dự án BĐS cao tầng/thấp tầng.</li>
+          <li><strong>Thiết lập khung giá:</strong> Phát triển đơn giá chi tiết đến từng sản phẩm và tính toán tỷ suất sinh lời.</li>
+          <li><strong>Phân tích & Dự báo:</strong> Đánh giá xu hướng thị trường và dự báo biến động đơn giá đất trong tương lai.</li>
+          <li><strong>Tối ưu hóa dữ liệu:</strong> Sử dụng công cụ nội bộ để xây dựng các chỉ số đánh giá tổng quan BĐS.</li>
         </ul>
       </div>
     </div>

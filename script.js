@@ -22,9 +22,9 @@ function initParticles() {
       this.y = Math.random() * canvas.height;
       this.vx = (Math.random() - 0.5) * 0.3;
       this.vy = (Math.random() - 0.5) * 0.3;
-      this.radius = Math.random() * 2 + 0.5;
-      this.opacity = Math.random() * 0.4 + 0.1;
-      this.color = ['139,92,246', '244,114,182', '6,182,212'][Math.floor(Math.random() * 3)];
+      this.radius = Math.random() * 1.5 + 0.5;
+      this.opacity = Math.random() * 0.3 + 0.1;
+      this.color = ['34,211,238', '56,189,248', '139,92,246'][Math.floor(Math.random() * 3)];
     }
     update() {
       this.x += this.vx;
