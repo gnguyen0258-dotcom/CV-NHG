@@ -209,8 +209,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const typewriterElement = document.getElementById('typewriter-text');
   if (typewriterElement) {
     const phrases = [
+      "Chuyên viên Kiểm soát Dữ liệu BĐS",
       "Chuyên viên Phát triển Dữ liệu BĐS",
-      "Chuyên viên Dự án",
       "Nhà phân tích thị trường Bất động sản"
     ];
     let phraseIndex = 0;
